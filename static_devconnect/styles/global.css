@@ -1,0 +1,71 @@
+@import url('https://fonts.googleapis.com/css2?family=Oi&family=Source+Sans+3:ital,wght@0,200..900;1,200..900&display=swap');
+
+@font-face {
+    font-family:billabong;
+    src: url(../assets/fonts/Billabong/billabong.ttf/),
+    url(../assets/fonts/Billabong/billabong_regular.otf);  
+}
+
+
+/*variantes*/
+:root{
+    --cor-preto: #000000;
+    --cor-vermelho: #9B0000;
+    --cor-branco: #F1F1F1;
+    --cor-cinza-escuro: #7F7F7F;
+    --cor-cinza-mais-claro: #D0D0D0;
+
+    --borda: 1px solid var(--cor-preto);
+    --borda-arredondada: 2px;
+    
+    --tamanho-fonte-lg: 20px;
+    --tamanho-fonte-md: 16px;
+    --tamanho-fonte-sm: 14px;
+}
+
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", sans-serif;
+}
+
+
+body{
+    background-color: var(--cor-branco);
+
+
+}
+h1{
+    position: absolute;
+    z-index: -1;
+    opacity: 0;
+
+
+}
+
+.formulario-botao-azul{
+   background-color: var(--cor-vermelho);
+   border-radius: var(--borda-arredondada);
+   border: none;
+   height: 35px;
+
+   color: var(--cor-branco);
+   font-size: var(--tamanho-fonte-sm);
+
+}
+
+.formulario-campos > input{
+    border: var(--borda);
+    height: 35px;
+    background-color: var(--cor-cinza-mais-claro);
+
+    color: var(--cor-cinza-escuro);
+    font-size: var(--tamanho-fonte-sm);
+    border-radius: var(--borda-arredondada);
+}
+.formulario-campos > label{
+     font-size: var(--tamanho-fonte-sm);
+     color: var(--cor-preto);
+     font-weight: 600;
+}
